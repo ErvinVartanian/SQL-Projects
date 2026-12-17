@@ -1,6 +1,5 @@
 -- Stock exploratory Project--
 
-USE stock_project;
 
 SELECT *
 FROM stocks
