@@ -193,12 +193,6 @@ alter table layoffs_staging2
 drop column row_num;
 
 
--- Data Cleaning Project Completed-- 
-
--- 1. Remove Duplicates
--- 2. Standardize The Data
--- 3. Null Values or Blank Values
--- 4. Remove Any Columns or Rows
 
 
 
